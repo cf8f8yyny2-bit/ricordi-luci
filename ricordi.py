@@ -64,11 +64,11 @@ st.markdown("""
 # ---------------- PAGINA 1: I RICORDI DEL 2026 ----------------
 if st.session_state.pagina == 1:
     cards = [
-        {"titolo": "CALABRIA EDITION", "sottotitolo": "in preda alle crisi d'amore🫠 ma comunque pazzesche!", "foto": "/Users/mariaassuntaiacovo/Desktop/regalo luci/IMG_7516.jpeg", "colore": "linear-gradient(135deg, #ff9a9e, #fad0c4)"},
-        {"titolo": "PAZZE AD IBIZAAAAAA", "sottotitolo": "serate pazze nella isla bonita🌴🍒", "foto": "/Users/mariaassuntaiacovo/Desktop/regalo luci/IMG_9335.jpeg", "colore": "linear-gradient(135deg, #a18cd1, #fbc2eb)"},
-        {"titolo": "IN GIRO PER LA CAPITALE🏛️", "sottotitolo": "un maritozzo grazieeeeee", "foto": "/Users/mariaassuntaiacovo/Desktop/regalo luci/IMG_0399.jpeg", "colore": "linear-gradient(135deg, #84fab0, #8fd3f4)"},
-        {"titolo": "GITA IN QUEL DI PONTE DI 🪵", "sottotitolo": "al freddo ma sempre con stile!", "foto": "/Users/mariaassuntaiacovo/Desktop/regalo luci/IMG_0646.jpeg", "colore": "linear-gradient(135deg, #fccb90, #d57eeb)"},
-    ]
+    {"titolo": "CALABRIA EDITION", "sottotitolo": "in preda alle crisi d'amore🫠 ma comunque pazzesche!", "foto": "IMG_7516.jpeg", "colore": "linear-gradient(135deg, #ff9a9e, #fad0c4)"},
+    {"titolo": "PAZZE AD IBIZAAAAAA", "sottotitolo": "serate pazze nella isla bonita🌴🍒", "foto": "IMG_9335.jpeg", "colore": "linear-gradient(135deg, #a18cd1, #fbc2eb)"},
+    {"titolo": "IN GIRO PER LA CAPITALE🏛️", "sottotitolo": "un maritozzo grazieeeeee", "foto": "IMG_0399.jpeg", "colore": "linear-gradient(135deg, #84fab0, #8fd3f4)"},
+    {"titolo": "GITA IN QUEL DI PONTE DI 🪵", "sottotitolo": "al freddo ma sempre con stile!", "foto": "IMG_0646.jpeg", "colore": "linear-gradient(135deg, #fccb90, #d57eeb)"},
+]
 
     st.markdown("<h1>I nostri ricordi del 2026 🤪💝</h1>", unsafe_allow_html=True)
     st.markdown("<p class='sub'>Tocca ogni card per girarla e scoprire la foto!</p>", unsafe_allow_html=True)
@@ -208,7 +208,7 @@ elif st.session_state.pagina == 2:
     st.markdown("<p class='sub'>Tocca la card per scoprire la sorpresa! 🎁</p>", unsafe_allow_html=True)
 
     # Sostituisci "finale2027.jpeg" con il nome esatto della tua immagine finale
-    foto_finale = "/Users/mariaassuntaiacovo/Desktop/regalo luci/finale2027.jpeg"
+    foto_finale = "finale2027.jpeg"
     try:
         src_finale = img_to_base64(foto_finale)
         back_finale = f'<img src="{src_finale}" alt="Sorpresa 2027">'
